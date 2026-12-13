@@ -1,0 +1,20 @@
+# NOTICE
+
+MusicDG — 聚合音乐播放器
+
+Copyright (c) 2026 MusicDG contributors @BoXueDuoCai and DeepSeek-v4.1-flash.
+
+Required Notice: Copyright (c) 2026 MusicDG contributors @BoXueDuoCai and DeepSeek-v4.1-flash.
+
+Licensed under the PolyForm Noncommercial License 1.0.0.
+License URL: https://polyformproject.org/licenses/noncommercial/1.0.0
+Full text: ./LICENSE
+
+This project is source-available, not open source. No commercial use is granted.
+If you distribute MusicDG or modified copies, you must pass on this license,
+the Required Notice line above, and the third-party notices.
+
+Third-party components and their licenses are listed in THIRD_PARTY_NOTICES.md.
+MusicDG depends on musicdl by CharlesPikachu (Zhenchao Jin), also under
+PolyForm Noncommercial 1.0.0; its copyright and license are reproduced in
+./licenses/musicdl-LICENSE.txt.

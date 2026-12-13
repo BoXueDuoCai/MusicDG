@@ -1,0 +1,12 @@
+{
+  "id": "aurora-theme",
+  "name": "极光主题",
+  "version": "1.0.0",
+  "api_version": 1,
+  "description": "在界面背后叠加一层缓慢流动的极光光晕，并提供一个可调强度的设置项。",
+  "author": "MusicDG",
+  "permissions": ["ui.style", "ui.settings", "storage"],
+  "frontend": "client.js",
+  "example": true,
+  "default_enabled": false
+}

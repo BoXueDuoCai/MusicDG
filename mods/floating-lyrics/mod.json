@@ -1,0 +1,13 @@
+{
+  "id": "floating-lyrics",
+  "name": "悬浮播放器",
+  "version": "1.0.0",
+  "api_version": 1,
+  "description": "使用 Document Picture-in-Picture 创建真正的系统级置顶悬浮播放器（可跨应用显示）；不支持时回退为独立浏览器弹窗。附带悬浮窗与播放器按钮。",
+  "author": "MusicDG",
+  "permissions": ["ui.window", "player.control", "ui.sidebar", "ui.player"],
+  "frontend": "client.js",
+  "styles": ["style.css"],
+  "example": true,
+  "default_enabled": false
+}

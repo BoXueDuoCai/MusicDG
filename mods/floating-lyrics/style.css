@@ -1,0 +1,87 @@
+.floating-player {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  color: var(--text);
+}
+
+.floating-player-main {
+  display: flex;
+  gap: 10px;
+  min-width: 0;
+  align-items: center;
+}
+
+.floating-player .cover {
+  width: 54px;
+  height: 54px;
+  border-radius: 10px;
+}
+
+.floating-player-meta {
+  min-width: 0;
+  flex: 1;
+}
+
+.floating-player-title {
+  font-size: 13px;
+  font-weight: 650;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.floating-player-artist {
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--faint);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.floating-player-progress {
+  height: 4px;
+  border-radius: 99px;
+  background: var(--range-track);
+  overflow: hidden;
+}
+
+.floating-player-progress i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+  transition: width 0.25s linear;
+}
+
+.floating-player-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.floating-player-controls .icon-btn {
+  width: 30px;
+  height: 30px;
+}
+
+.floating-player-play {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, #9d7bff, #7c3aed);
+}
+
+.floating-player-time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--faint);
+  font-variant-numeric: tabular-nums;
+}

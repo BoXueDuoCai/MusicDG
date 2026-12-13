@@ -1,0 +1,12 @@
+{
+  "id": "itunes-preview-source",
+  "name": "iTunes 试听音源",
+  "version": "1.0.0",
+  "api_version": 1,
+  "description": "向 MusicDG 的来源列表添加一个 iTunes Search 音源（30 秒试听片段），演示 Mod 如何注册自定义音乐源。",
+  "author": "MusicDG",
+  "permissions": ["network", "api.routes", "sources"],
+  "backend": "main.py",
+  "example": true,
+  "default_enabled": false
+}

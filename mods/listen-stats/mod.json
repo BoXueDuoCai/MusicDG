@@ -1,0 +1,13 @@
+{
+  "id": "listen-stats",
+  "name": "听歌统计",
+  "version": "1.0.0",
+  "api_version": 1,
+  "description": "统计你播放过的歌曲，提供后端 API、侧栏页面和实时刷新。示例包含 Python 后端与前端页面。",
+  "author": "MusicDG",
+  "permissions": ["api.routes", "storage", "ui.view", "ui.sidebar", "server.events"],
+  "backend": "main.py",
+  "frontend": "client.js",
+  "example": true,
+  "default_enabled": false
+}
