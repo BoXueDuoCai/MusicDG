@@ -1,8 +1,11 @@
 # MusicDG · 聚合音乐播放器
 
 > 作者：**MusicDG contributors @BoXueDuoCai and DeepSeek-v4.1-flash**
+> 
 > 许可证：**PolyForm Noncommercial 1.0.0**（源码可见、仅限非商业使用）
+> 
 > 基于开源项目 [musicdl](https://github.com/CharlesPikachu/musicdl) 构建的现代化聚合音乐软件。
+> 
 > **永久免费 · 无会员 · 无广告 · 无登录**，搜索到的歌曲可以直接播放，也可以下载到本地。
 
 MusicDG 把 musicdl 支持的 57 个音乐源聚合成一个界面：一次搜索，各音源并发解析，结果**逐条流式浮现**；点开即播，拖动进度条即时定位；下载实时显示 MB、速度与剩余时间。
